@@ -1,0 +1,9 @@
+{
+  "client_id": "https://yoonjaelee1.github.io/prix-refcheck-client/client.json",
+  "client_name": "마이리얼트립 레퍼체크 동의서 자동발송",
+  "redirect_uris": ["https://recruit.myrealtrip.net/api/prix/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "contracts:read signatures:write"
+}
